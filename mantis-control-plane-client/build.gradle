@@ -14,14 +14,10 @@
  * limitations under the License.
  */
 
-ext {
-    mantisVersion = '1.+'
-}
-
 dependencies {
-    compile project(':mantis-control-plane-core')
+    compile project(":mantis-control-plane:mantis-control-plane-core")
 
-    compile "io.mantisrx:mantis-remote-observable:$mantisVersion"
+    compile project(":mantis-remote-observable")
 
     testCompile "junit:junit-dep:$junitVersion"
     testCompile "org.mockito:mockito-all:$mockitoVersion"
