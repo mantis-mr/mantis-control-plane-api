@@ -15,9 +15,9 @@
  */
 
 dependencies {
-    implementation project(':mantis-runtime')
-    implementation project(":mantis-control-plane:mantis-control-plane-client")
-    implementation project(':mantis-server:mantis-server-worker-client')
+    implementation "io.mantisrx:mantis-runtime:${mantisVersion}"
+    implementation project(":mantis-control-plane-client")
+    implementation project(':mantis-server-worker-client')
 
     implementation libraries.slf4jApi
     implementation libraries.spectatorApi

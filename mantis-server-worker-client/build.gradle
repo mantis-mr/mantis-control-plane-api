@@ -15,8 +15,8 @@
  */
 
 dependencies {
-    api project(":mantis-control-plane:mantis-control-plane-core")
-    api project(":mantis-control-plane:mantis-control-plane-client")
+    api project(":mantis-control-plane-core")
+    api project(":mantis-control-plane-client")
 
     implementation libraries.spectatorApi
 

@@ -27,7 +27,7 @@ ext {
 
 dependencies {
 
-    api project(":mantis-common")
+    api "io.mantisrx:mantis-common:${mantisVersion}"
 
     api "org.skife.config:config-magic:$configMagicVersion"
     api libraries.flinkRpcApi

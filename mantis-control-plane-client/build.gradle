@@ -17,21 +17,21 @@
 dependencies {
     implementation libraries.asyncHttpClient
     implementation libraries.spotifyFutures
-    api project(":mantis-control-plane:mantis-control-plane-core")
+    api project(":mantis-control-plane-core")
 
-    api project(":mantis-remote-observable")
+    api "io.mantisrx:mantis-remote-observable:${mantisVersion}"
 
     testImplementation libraries.junit4
     testImplementation libraries.mockitoCore3
     testImplementation libraries.spectatorApi
-    testImplementation(testFixtures(project(":mantis-common")))
+    testImplementation(testFixtures("io.mantisrx:mantis-common:${mantisVersion}"))
 }
 
 tasks.named('compileJava') {
-    dependsOn project(':mantis-control-plane:mantis-control-plane-core').tasks.named('jar')
+    dependsOn project(':mantis-control-plane-core').tasks.named('jar')
 }
 tasks.named('delombok') {
-    dependsOn project(':mantis-control-plane:mantis-control-plane-core').tasks.named('jar')
+    dependsOn project(':mantis-control-plane-core').tasks.named('jar')
 }
 
 tasks.withType(Test) {
